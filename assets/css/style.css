@@ -1,0 +1,203 @@
+/* ======== ESTILO GENERAL ======== */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #111;
+  color: #fff;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+main {
+  background-color: #111;
+  padding: 40px 20px;
+}
+
+/* ======== HEADER ======== */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: #000;
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+}
+
+header h1 {
+  font-size: 2em;
+  font-weight: bold;
+}
+
+/* ======== NAV ======== */
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: #e94bd2;
+  padding: 10px 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* ======== SECCIÓN ARTISTAS ======== */
+.artista {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 20px;
+  margin: 40px;
+  background-color: #222;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.artista img {
+  border-radius: 8px;
+}
+
+.artista div {
+  text-align: left;
+}
+
+.artista button {
+  margin-top: 10px;
+  padding: 10px 15px;
+  background-color: #D25AB8;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.artista button:hover {
+  background-color: #a2428e;
+}
+
+/* ======== GALERÍA ======== */
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  max-width: 1000px;
+  margin: auto;
+  padding: 20px;
+}
+
+.galeria img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+  transition: transform 0.3s ease;
+}
+
+.galeria img:hover {
+  transform: scale(1.05);
+}
+
+/* ======== RESPONSIVE ======== */
+@media (min-width: 600px) {
+  .galeria {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .galeria {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* ======== FOOTER ======== */
+footer {
+  background-color: #0c0c0c;
+  color: #ccc;
+  padding: 10px;
+  margin-top: 40px;
+}
+
+/* ======== MERCH / PRODUCTOS ======== */
+.banner {
+  width: 100%;
+  height: auto;
+  margin-bottom: 20px;
+}
+
+.productos {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.producto {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 20px;
+  background-color: #1f1f1f;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  position: relative;
+}
+
+.producto img {
+  width: 150px;
+  height: auto;
+  border-radius: 5px;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  flex: 1;
+  color: white;
+}
+
+.producto h3 {
+  margin: 0 0 5px 0;
+  font-size: 1.2em;
+}
+
+.producto p {
+  margin: 0;
+  font-size: 0.95em;
+}
+
+.boton-comprar {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  padding: 10px 15px;
+  background-color: #e754e7;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.boton-comprar:hover {
+  background-color: #b2469c;
+}
